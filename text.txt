@@ -1,0 +1,8 @@
+BOT_TOKEN=8245522981:AAGbMHJnf4AhW71L4g68vOJUjXMaP3OieC0
+MONGODB_URI=mongodb+srv://praveenji9599_db_user:<db_password>@cluster0.tzznkh8.mongodb.net/?appName=Cluster0
+DATABASE_NAME=my_database
+API_URL=https://https://kimstress.st
+API_KEY=7d6134479bd735f9c85b0ac129ef5df47
+2b11614e6f6eec07a00fcc0240c7ca
+ADMIN_IDS=5858083762
+```
